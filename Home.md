@@ -8,8 +8,7 @@ As a Functional Programmer in Java - you must know the following but not limited
 
 1. Lambda expression - basic structure of it and how write your stuff using lambda expression ()-> {}
 
-2.Functional Interfaces [java.util.function package](https://docs.oracle.com/javase/8/docs/api/index.html?
-java/util/function/package-summary.html)
+2.Functional Interfaces [java.util.function package](https://docs.oracle.com/javase/8/docs/api/index.html?java/util/function/package-summary.html)
 
 3.Method references
 
