@@ -7,8 +7,12 @@ Java 8 introduced the functional programming. You must visit the [JSR335](https:
 As a Functional Programmer in Java - you must know the following but not limited to. More you practice , more hands-on you will get.
 
 1. Lambda expression - basic structure of it and how write your stuff using lambda expression ()-> {}
-2.Functional Interfaces [java.util.function package](https://docs.oracle.com/javase/8/docs/api/index.html?java/util/function/package-summary.html)
+
+2.Functional Interfaces [java.util.function package](https://docs.oracle.com/javase/8/docs/api/index.html?
+java/util/function/package-summary.html)
+
 3.Method references
+
 4.Stream APIs 
 
 
